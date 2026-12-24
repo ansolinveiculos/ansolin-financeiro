@@ -5,8 +5,7 @@ import {
   LayoutDashboard, 
   FileText, 
   PlusCircle, 
-  LogOut, 
-  CircleDollarSign,
+  LogOut,
   User as UserIcon,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -29,11 +28,8 @@ export function Layout({ children, currentView, onViewChange, user, onLogout }: 
     <div className="flex flex-col h-screen bg-[#F8FAFC] font-sans text-slate-900 overflow-hidden">
       {/* Header Compacto */}
       <header className="h-14 bg-white border-b border-slate-100 px-4 flex items-center justify-between sticky top-0 z-50 shrink-0">
-        <div className="flex items-center gap-2">
-          <div className="p-1.5 bg-slate-900 rounded-lg">
-            <CircleDollarSign className="w-5 h-5 text-white" />
-          </div>
-          <span className="font-black text-sm tracking-tight text-slate-900 leading-none">ANSOLIN</span>
+        <div className="flex items-center">
+          <img src="/logo-ansolin.jpg" alt="Ansolin Veículos" className="h-10 w-auto" />
         </div>
         
         <div className="flex items-center gap-3">
