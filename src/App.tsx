@@ -67,13 +67,9 @@ export default function App() {
           className="max-w-sm w-full space-y-8 p-10 bg-white rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-100 text-center"
         >
           <div className="flex justify-center">
-            <div className="p-5 bg-slate-900 rounded-2xl rotate-3 shadow-lg">
-              <CircleDollarSign className="w-10 h-10 text-white" />
-            </div>
+            <img src="/logo-ansolin.jpg" alt="Ansolin Veículos" className="w-[260px] max-w-full h-auto" />
           </div>
           <div className="space-y-2">
-            <h1 className="text-3xl font-black tracking-tight text-slate-900">ANSOLIN</h1>
-            <div className="h-1 w-12 bg-slate-200 mx-auto rounded-full" />
             <p className="text-sm text-slate-500 font-medium px-4">Gestão inteligente de financiamentos automotivos.</p>
           </div>
           <div className="pt-4">
